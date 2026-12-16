@@ -1,0 +1,52 @@
+# Old site paths → home. Cloudflare Pages follows a redirect even when a
+# file exists, so there is no catch-all: /* would also send CSS, images,
+# and 404.html to the homepage.
+
+/principios / 302
+/principios/ / 302
+/principios-mbs / 302
+/principios-mbs/ / 302
+/cursos / 302
+/cursos/ / 302
+/mbs-plus / 302
+/mbs-plus/ / 302
+/login / 302
+/login/ / 302
+/registro / 302
+/registro/ / 302
+/auth / 302
+/auth/ / 302
+/episodios / 302
+/episodios/ / 302
+/tienda / 302
+/tienda/ / 302
+/privacy / 302
+/privacy/ / 302
+/privacidad / 302
+/privacidad/ / 302
+/terms / 302
+/terms/ / 302
+/terminos / 302
+/terminos/ / 302
+/herramientas / 302
+/herramientas/ / 302
+/fundamentos-felicidad / 302
+/fundamentos-felicidad/ / 302
+/fundamentos-estar-bien / 302
+/fundamentos-estar-bien/ / 302
+/fundamentos-cumplimiento / 302
+/fundamentos-cumplimiento/ / 302
+/dashboard / 302
+/dashboard/ / 302
+/profile / 302
+/profile/ / 302
+/admin / 302
+/admin/ / 302
+/unsubscribe / 302
+/unsubscribe/ / 302
+/index.html / 302
+
+# Dynamic rules after the static ones.
+/cursos/* / 302
+/admin/* / 302
+/assets/* / 302
